@@ -1,0 +1,48 @@
+site_name: VoltGuard BMS SDK Docs
+site_description: Production-style Embedded C, CAN 2.0B, and Verification Documentation Sample
+site_author: Heramb Dipak Kulkarni
+site_url: https://heramb2306.github.io/voltguard-bms-docs/
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Overview & Quickstart: index.md
+  - System Architecture: architecture.md
+  - CAN Protocol Reference: can-protocol.md
+  - C API Reference (Doxygen): api/index.html
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
