@@ -26,3 +26,4 @@ void bms_task_100ms(const bms_pack_telemetry_t *p_pack) {
     }
     hal_can_transmit(&tx_frame);
 }
+```
