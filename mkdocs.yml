@@ -32,6 +32,9 @@ nav:
   - Overview & Quickstart: index.md
   - System Architecture: architecture.md
   - CAN Protocol Reference: can-protocol.md
+  - Verification & Compliance:
+      - Test Specification (SWE.4): test-specification.md
+      - Traceability Matrix (RTM): traceability-matrix.md
   - C API Reference (Doxygen): api/index.html
 
 markdown_extensions:
