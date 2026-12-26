@@ -1,0 +1,23 @@
+PROJECT_NAME           = "VoltGuard BMS CAN SDK"
+PROJECT_NUMBER         = "v1.2.0"
+PROJECT_BRIEF          = "Automotive-Grade Embedded C Telemetry & Fault Interface"
+
+INPUT                  = include/
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.c
+
+OUTPUT_DIRECTORY       = docs/api
+HTML_OUTPUT            = .
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_ALL            = YES
+JAVADOC_AUTOBRIEF      = YES
+WARN_AS_ERROR          = NO
+
+GENERATE_TREEVIEW      = YES
+DISABLE_INDEX          = NO
+FULL_SIDEBAR           = NO
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
